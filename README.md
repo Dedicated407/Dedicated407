@@ -2,7 +2,7 @@
 #### I am glad to see you in my profile. You can find all the necessary information about me below.
 
 - 🌱 I’m currently learning C#, Kotlin
-- 📫 Email me: tsypin.i.p@mail.ru
+- 📫 Email me: tsypin.i.p@gmail.com
 
 ## Codewars
 
